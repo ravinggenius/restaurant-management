@@ -1,3 +1,5 @@
+**NOTE** Project is archived. This code was written for an interview, and it hasn't been maintained since.
+
 ## Local Setup
 
 1. Clone project and change directories.
